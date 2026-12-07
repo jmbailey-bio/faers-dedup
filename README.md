@@ -1,11 +1,13 @@
 # faers-dedup
 
 [![CI](https://github.com/jmbailey-bio/faers-dedup/actions/workflows/ci.yml/badge.svg)](https://github.com/jmbailey-bio/faers-dedup/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/jmbailey-bio/faers-dedup)](https://github.com/jmbailey-bio/faers-dedup/releases)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Live Playground](https://img.shields.io/badge/Live%20Demo-northwatchbio.com%2Ffaers--dedup-0ea5e9)](https://northwatchbio.com/faers-dedup.html)
 
 **Order-invariant cross-manufacturer patient deduplication and entry-level suspect disproportionality auditing for FDA FAERS (OpenFDA).**
 
-Zero external runtime dependencies (pure Python 3.9+ standard library).
+Zero external runtime dependencies (pure Python 3.9+ standard library) · **[Try the Live Interactive Browser Playground →](https://northwatchbio.com/faers-dedup.html)**
 
 ## Why `faers-dedup`?
 
@@ -24,7 +26,7 @@ Two well-known artifacts routinely corrupt naive OpenFDA FAERS pharmacovigilance
 ## Installation
 
 ```bash
-pip install git+https://github.com/jmbailey-bio/faers-dedup.git
+pip install git+https://github.com/jmbailey-bio/faers-dedup.git@v0.1.0
 ```
 
 ## Quickstart
@@ -50,8 +52,16 @@ nsclc_suspect_ids = {
 }
 ```
 
+## Running Tests & Contributing
+
+```bash
+python3 -m unittest discover -s tests -v
+```
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for issue reporting, contribution guidelines, and support.
+
 ## Citation
 
 If you use `faers-dedup` in published pharmacovigilance or drug-safety research, please cite [CITATION.cff](CITATION.cff) and the *Journal of Open Source Software* manuscript in [`paper/paper.md`](paper/paper.md).
 
-**Author:** Jacob M. Bailey — ORCID [0009-0000-6433-5772](https://orcid.org/0009-0000-6433-5772)
+**Author:** Jacob M. Bailey · Northwatch BioSystems (Maine) · ORCID [0009-0000-6433-5772](https://orcid.org/0009-0000-6433-5772) · `jacob@northwatchbio.com`
