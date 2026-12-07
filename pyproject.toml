@@ -10,7 +10,7 @@ readme = "README.md"
 license = {text = "MIT"}
 requires-python = ">=3.9"
 authors = [
-    {name = "Jacob M. Bailey", email = "jacob.michael.bailey@gmail.com"}
+    {name = "Jacob M. Bailey", email = "jacob@northwatchbio.com"}
 ]
 keywords = ["pharmacovigilance", "FAERS", "OpenFDA", "deduplication", "drug-safety", "bioinformatics"]
 classifiers = [
@@ -25,7 +25,8 @@ classifiers = [
 [project.urls]
 Homepage = "https://github.com/jmbailey-bio/faers-dedup"
 Repository = "https://github.com/jmbailey-bio/faers-dedup"
-Portal = "https://jmbailey-bio.github.io"
+"Live Demo" = "https://northwatchbio.com/faers-dedup.html"
+Portal = "https://northwatchbio.com"
 
 [tool.setuptools]
 package-dir = {"" = "src"}
