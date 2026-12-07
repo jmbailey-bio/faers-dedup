@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "faers-dedup"
+version = "0.1.0"
+description = "Order-invariant cross-manufacturer patient deduplication and entry-level suspect disproportionality auditing for FDA FAERS (OpenFDA)."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [
+    {name = "Jacob M. Bailey", email = "jacob.michael.bailey@gmail.com"}
+]
+keywords = ["pharmacovigilance", "FAERS", "OpenFDA", "deduplication", "drug-safety", "bioinformatics"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+    "Topic :: Scientific/Engineering :: Medical Science Apps.",
+]
+
+[project.urls]
+Homepage = "https://github.com/jmbailey-bio/faers-dedup"
+Repository = "https://github.com/jmbailey-bio/faers-dedup"
+Portal = "https://jmbailey-bio.github.io"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

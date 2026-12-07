@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use faers-dedup in academic or pharmacovigilance work, please cite it as below."
+title: "faers-dedup: Order-invariant cross-manufacturer patient deduplication and entry-level suspect auditing for FDA FAERS"
+type: software
+version: "0.1.0"
+date-released: "2026-12-07"
+license: MIT
+authors:
+  - family-names: Bailey
+    given-names: Jacob M.
+    orcid: "https://orcid.org/0009-0000-6433-5772"
+    email: jacob.michael.bailey@gmail.com
+repository-code: "https://github.com/jmbailey-bio/faers-dedup"
+url: "https://jmbailey-bio.github.io"
